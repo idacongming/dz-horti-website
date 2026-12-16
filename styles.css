@@ -56,6 +56,9 @@ h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -0.035em; }
 .brand-mark { width: 38px; height: 38px; border-radius: 11px; background: var(--green); display: grid; place-items: center; color: #062712; font-weight: 800; font-size: 15px; letter-spacing: -0.08em; box-shadow: inset 0 0 0 1px rgba(0,0,0,.05); }
 .brand-name { font-size: 19px; font-weight: 800; letter-spacing: -0.055em; white-space: nowrap; }
 .brand-name span { color: var(--green-dark); }
+.brand-logo { display: block; width: 42px; height: 48px; object-fit: contain; }
+.footer-logo { width: 50px; height: 57px; filter: brightness(0) invert(1); }
+.greatphar-logo { display: block; width: 220px; height: auto; max-width: 100%; margin-bottom: 24px; }
 .main-nav { display: flex; align-items: center; gap: 24px; margin-left: 18px; }
 .nav-link { border: 0; background: transparent; padding: 27px 0 25px; color: #3b433e; font-size: 13px; font-weight: 700; position: relative; white-space: nowrap; }
 .nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: 17px; height: 2px; background: var(--green); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
@@ -162,6 +165,9 @@ h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -0.035em; }
 .product-visual { position: relative; aspect-ratio: 1.18; background: linear-gradient(145deg, #f7f9f5, #edf1e9); display: grid; place-items: center; overflow: hidden; }
 .product-visual::after { content: ""; position: absolute; width: 150px; height: 150px; border-radius: 50%; background: rgba(5,218,84,.08); filter: blur(4px); }
 .product-visual svg { width: 68%; height: 68%; color: #526458; position: relative; z-index: 1; }
+.product-visual img { width: 86%; height: 86%; object-fit: contain; position: relative; z-index: 1; mix-blend-mode: multiply; }
+.modal-visual img { width: 88%; height: 88%; object-fit: contain; position: relative; z-index: 1; mix-blend-mode: multiply; }
+.quote-item-visual img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .product-card.is-placeholder .product-visual { background: repeating-linear-gradient(135deg, #f6f7f4, #f6f7f4 12px, #f0f2ed 12px, #f0f2ed 24px); }
 .product-card.is-placeholder .product-visual svg { opacity: .42; }
 .photo-soon { position: absolute; z-index: 2; bottom: 12px; left: 50%; transform: translateX(-50%); padding: 5px 9px; border-radius: 999px; background: rgba(255,255,255,.86); border: 1px solid rgba(20,20,20,.07); color: #68716b; font-size: 9px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }

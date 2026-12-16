@@ -62,7 +62,7 @@ const dict = {
     categoriesTitle: "Всё, что нужно гроушопу",
     categoriesDesc: "Начните с одной категории или соберите комплексное решение.",
     catLighting: "Освещение", catClimate: "Климат", catVentilation: "Вентиляция", catIrrigation: "Полив и питание", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
-    catLightingCount: "8 моделей", catClimateCount: "2 позиции · скоро", catVentilationCount: "2 позиции · скоро", catIrrigationCount: "Скоро", catCo2Count: "2 позиции · скоро", catTrolCount: "Официальный дистрибьютор", catGreatpharCount: "LED для теплиц",
+    catLightingCount: "8 моделей", catClimateCount: "2 позиции", catVentilationCount: "2 позиции", catIrrigationCount: "Скоро", catCo2Count: "2 позиции", catTrolCount: "Официальный дистрибьютор", catGreatpharCount: "LED для теплиц",
     featuredKicker: "D&Z Horti Lighting",
     featuredTitle: "Светильники для разных форматов",
     featuredDesc: "От компактных моделей для небольших зон до мощных систем с FR и UV.",
@@ -105,7 +105,7 @@ const dict = {
     footerNote: "Цены по запросу после проверки компании",
     catalogKicker: "Каталог D&Z Horti",
     catalogTitle: "Каталог для гроушопа",
-    catalogDesc: "8 моделей освещения D&Z Horti и первые позиции климата, вентиляции и CO₂. Фото и характеристики дополнительных категорий появятся после получения материалов.",
+    catalogDesc: "8 моделей освещения D&Z Horti, контроллеры, вентиляция и оборудование CO₂. Фото добавлены; точные характеристики и наличие подтверждает менеджер.",
     filterAll: "Все", filterLighting: "Освещение", filterClimate: "Климат", filterVentilation: "Вентиляция", filterCo2: "CO₂",
     searchPlaceholder: "Поиск по модели или категории",
     noResults: "По вашему запросу ничего не найдено.",
@@ -142,13 +142,14 @@ const dict = {
     greatScenario2: "Овощные культуры", greatScenario2p: "Решения для зон выращивания овощей: от всходов до продуктивной стадии — по агрономической задаче.",
     greatScenario3: "Масштаб объекта", greatScenario3p: "Комплектация с учётом площади, высоты монтажа, количества секций и электроснабжения.",
     greatProductsKicker: "Продукция",
-    greatProductsTitle: "Каталог готовится к публикации",
-    greatProductsDesc: "Здесь появятся модели Greatphar, технические характеристики, спектральные данные и схемы монтажа. Пока уточнение доступных моделей — через менеджера.",
+    greatProductsTitle: "Модели Greatphar для теплиц",
+    greatProductsDesc: "Представляем DZ22 и DZ32 для проектов дополнительного освещения. Полные характеристики, спектральные данные и схемы монтажа предоставим под выбранную модель.",
+    greatProductDesc: "Светильник Greatphar для коммерческих теплиц. Подберём мощность и комплектацию под площадь, культуру и условия монтажа.",
     greatSpecsTitle: "Что уточним для подбора",
     greatSpec1: "Площадь и культура", greatSpec1p: "Тип теплицы, культура, стадия роста и целевой режим освещения.",
     greatSpec2: "Монтаж и электрика", greatSpec2p: "Высота подвеса, шаг установки, напряжение и доступная мощность.",
     greatSpec3: "Условия среды", greatSpec3p: "Влажность, температура, влагозащита и особенности эксплуатации.",
-    greatNote: "Характеристики и совместимость подтверждаются по выбранным моделям. Изображения и каталог будут добавлены после получения материалов.",
+    greatNote: "Характеристики и совместимость подтверждаются по выбранным моделям. Актуальное наличие и условия поставки уточняйте у менеджера.",
     greatPendingModel: "Модель уточняется", greatPendingDesc: "Позиция для будущей модели Greatphar. Фото, артикул и характеристики будут добавлены после получения материалов.",
     wholesalePageKicker: "B2B-партнёрство",
     wholesalePageTitle: "Оптовые поставки для гроушопов",
@@ -182,9 +183,9 @@ const dict = {
     toastRemoved: "Товар удалён из списка КП",
     toastCleared: "Список КП очищен",
     productDescLight: "Светильник D&Z Horti для оснащения гроутентов и растительных зон. Подберём конфигурацию под площадь и формат магазина.",
-    productDescClimate: "Позиция категории «Климат». Модель, фото и точные характеристики будут добавлены после получения материалов.",
-    productDescVentilation: "Позиция категории «Вентиляция». Модель, фото и точные характеристики будут добавлены после получения материалов.",
-    productDescCo2: "Позиция категории «CO₂». Модель, фото и точные характеристики будут добавлены после выбора из материалов Barbara.",
+    productDescClimate: "Контроллер для управления освещением и климатом. Фото добавлено; точную модель, характеристики и наличие подтвердит менеджер.",
+    productDescVentilation: "Вентиляция для гроутента и канальных систем. Фото добавлено; диаметр, производительность и наличие уточняются.",
+    productDescCo2: "Оборудование Barbara для подачи и контроля CO₂. Фото добавлено; модель, параметры и совместимость подтверждаются при заказе.",
   },
   zh: {
     docTitle: "D&Z Horti — 为种植商店提供一站式配套方案",
@@ -219,7 +220,7 @@ const dict = {
     categoriesTitle: "种植商店需要的，这里都有",
     categoriesDesc: "可以从一个品类开始，也可以直接做整套配套。",
     catLighting: "照明", catClimate: "环境控制", catVentilation: "通风", catIrrigation: "灌溉水肥", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
-    catLightingCount: "8 个型号", catClimateCount: "2 个占位 · 待补充", catVentilationCount: "2 个占位 · 待补充", catIrrigationCount: "即将上线", catCo2Count: "2 个占位 · 待补充", catTrolCount: "官方分销商", catGreatpharCount: "温室 LED 补光",
+    catLightingCount: "8 个型号", catClimateCount: "2 款产品", catVentilationCount: "2 款产品", catIrrigationCount: "即将上线", catCo2Count: "2 款产品", catTrolCount: "官方分销商", catGreatpharCount: "温室 LED 补光",
     featuredKicker: "D&Z Horti 自有灯具",
     featuredTitle: "不同规模空间，都有对应的灯具",
     featuredDesc: "从小空间走量款，到带 FR / UV 的高端组合。",
@@ -262,7 +263,7 @@ const dict = {
     footerNote: "批发价需核实公司身份后提供",
     catalogKicker: "D&Z Horti 产品目录",
     catalogTitle: "种植商店产品目录",
-    catalogDesc: "8 款 D&Z Horti 灯具，以及首批控制、通风和 CO₂ 占位产品。补充资料收到后会补齐图片和参数。",
+    catalogDesc: "8 款 D&Z Horti 灯具，以及控制器、通风和 CO₂ 设备。图片已补齐，准确参数与库存由业务员确认。",
     filterAll: "全部", filterLighting: "照明", filterClimate: "环境控制", filterVentilation: "通风", filterCo2: "CO₂",
     searchPlaceholder: "搜索型号或品类",
     noResults: "没有找到匹配的产品。",
@@ -299,13 +300,14 @@ const dict = {
     greatScenario2: "蔬菜作物补光", greatScenario2p: "结合蔬菜种类、生长阶段和目标光照模式确认配置。",
     greatScenario3: "大型温室项目", greatScenario3p: "结合面积、安装高度、分区数量和供电条件进行配套。",
     greatProductsKicker: "产品资料",
-    greatProductsTitle: "产品目录整理中",
-    greatProductsDesc: "这里将展示 Greatphar 的型号、技术参数、光谱数据和安装示意。现阶段可先由业务员确认可选型号与项目适配。",
+    greatProductsTitle: "Greatphar 温室补光产品",
+    greatProductsDesc: "已加入 DZ22 与 DZ32 两款温室补光产品。完整参数、光谱数据和安装方案将按选型提供。",
+    greatProductDesc: "Greatphar 商业温室补光灯具，将根据面积、作物和安装条件确认适配功率与配套方案。",
     greatSpecsTitle: "选型前需要确认的信息",
     greatSpec1: "面积与作物", greatSpec1p: "温室类型、种植作物、生长阶段和目标补光时长。",
     greatSpec2: "安装与供电", greatSpec2p: "安装高度、灯具排布间距、电压和可用功率。",
     greatSpec3: "温室环境", greatSpec3p: "温湿度、防护要求及实际运行条件。",
-    greatNote: "具体参数与适配性以最终确认的型号为准；图片和目录将在收到资料后补充。",
+    greatNote: "具体参数与适配性以最终确认的型号为准；最新库存和供货条件请咨询业务员。",
     greatPendingModel: "型号待确认", greatPendingDesc: "Greatphar 产品资料占位。收到图片、货号和技术参数后将替换为正式产品。",
     wholesalePageKicker: "B2B 合作",
     wholesalePageTitle: "面向种植商店的批发供货",
@@ -339,28 +341,34 @@ const dict = {
     toastRemoved: "已从询价清单移除",
     toastCleared: "询价清单已清空",
     productDescLight: "D&Z Horti 植物补光灯具，适用于种植帐篷和植物空间。可根据面积与门店形式协助选型。",
-    productDescClimate: "环境控制品类占位产品。收到资料后会补充型号、图片和详细参数。",
-    productDescVentilation: "通风品类占位产品。收到资料后会补充型号、图片和详细参数。",
-    productDescCo2: "CO₂ 品类占位产品。收到 Barbara 资料并完成选型后会补充型号、图片和参数。",
+    productDescClimate: "用于照明与环境控制的控制器。图片已补齐，具体型号、参数和库存由业务员确认。",
+    productDescVentilation: "适用于种植帐篷和管道系统的风机。图片已补齐，直径、风量和库存需确认。",
+    productDescCo2: "Barbara 的 CO₂ 供给与控制设备。图片已补齐，具体型号、参数和兼容性在询价时确认。",
   }
 };
 
 const products = [
-  { id: "dz58-150", category: "lighting", brand: "D&Z Horti", model: "DZ58 150W", badge: "hit", power: "150 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz58-250", category: "lighting", brand: "D&Z Horti", model: "DZ58 250W", badge: "hit", power: "250 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz58-360", category: "lighting", brand: "D&Z Horti", model: "DZ58 360W", badge: "", power: "360 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz29-1000", category: "lighting", brand: "D&Z Horti", model: "DZ29 1000W PRO", badge: "new", power: "1000 Вт", spectrum: "PRO", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "", power: "800 + 100 Вт", spectrum: "UV", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz19-800", category: "lighting", brand: "D&Z Horti", model: "DZ19 800W + 60W FR + 60W UV", badge: "new", power: "800 + 60 + 60 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz19-1000", category: "lighting", brand: "D&Z Horti", model: "DZ19 1000W + 100W FR + 100W UV", badge: "", power: "1000 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "dz19-1200", category: "lighting", brand: "D&Z Horti", model: "DZ19 1200W + 100W FR + 100W UV", badge: "", power: "1200 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight" },
-  { id: "climate-01", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер климата — 01", badge: "soon", power: "220–240 В", spectrum: "Модель уточняется", eac: false, placeholder: true, descKey: "productDescClimate" },
-  { id: "climate-02", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер полива — 01", badge: "soon", power: "220–240 В", spectrum: "Модель уточняется", eac: false, placeholder: true, descKey: "productDescClimate" },
-  { id: "fan-01", category: "ventilation", brand: "D&Z Horti Selection", model: "Вентилятор для гроутента — 01", badge: "soon", power: "Модель уточняется", spectrum: "Воздухопоток по запросу", eac: false, placeholder: true, descKey: "productDescVentilation" },
-  { id: "fan-02", category: "ventilation", brand: "D&Z Horti Selection", model: "Канальный вентилятор — 01", badge: "soon", power: "Модель уточняется", spectrum: "Диаметр по запросу", eac: false, placeholder: true, descKey: "productDescVentilation" },
-  { id: "co2-01", category: "co2", brand: "Barbara Selection", model: "CO₂-генератор — 01", badge: "soon", power: "Модель уточняется", spectrum: "Производительность по запросу", eac: false, placeholder: true, descKey: "productDescCo2" },
-  { id: "co2-02", category: "co2", brand: "Barbara Selection", model: "CO₂-контроллер — 01", badge: "soon", power: "Модель уточняется", spectrum: "Датчик и диапазон по запросу", eac: false, placeholder: true, descKey: "productDescCo2" },
+  { id: "dz58-150", category: "lighting", brand: "D&Z Horti", model: "DZ58 150W", badge: "hit", power: "150 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-150.webp" },
+  { id: "dz58-250", category: "lighting", brand: "D&Z Horti", model: "DZ58 250W", badge: "hit", power: "250 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-250.webp" },
+  { id: "dz58-360", category: "lighting", brand: "D&Z Horti", model: "DZ58 360W", badge: "", power: "360 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-360.webp" },
+  { id: "dz29-1000", category: "lighting", brand: "D&Z Horti", model: "DZ29 1000W PRO", badge: "new", power: "1000 Вт", spectrum: "PRO", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz29-1000-pro.webp" },
+  { id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "", power: "800 + 100 Вт", spectrum: "UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz18-800-uv.webp" },
+  { id: "dz19-800", category: "lighting", brand: "D&Z Horti", model: "DZ19 800W + 60W FR + 60W UV", badge: "new", power: "800 + 60 + 60 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-800.webp" },
+  { id: "dz19-1000", category: "lighting", brand: "D&Z Horti", model: "DZ19 1000W + 100W FR + 100W UV", badge: "", power: "1000 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-1000.webp" },
+  { id: "dz19-1200", category: "lighting", brand: "D&Z Horti", model: "DZ19 1200W + 100W FR + 100W UV", badge: "", power: "1200 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-1200.webp" },
+  { id: "climate-01", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер освещения — 01", badge: "", power: "Модель уточняется", spectrum: "Параметры уточняются", eac: false, placeholder: true, descKey: "productDescClimate", image: "assets/products/controller-01.webp" },
+  { id: "climate-02", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер освещения — 02", badge: "", power: "Модель уточняется", spectrum: "Параметры уточняются", eac: false, placeholder: true, descKey: "productDescClimate", image: "assets/products/controller-02.webp" },
+  { id: "fan-01", category: "ventilation", brand: "D&Z Horti Selection", model: "Клипсовый вентилятор — 01", badge: "", power: "Модель уточняется", spectrum: "Воздухопоток по запросу", eac: false, placeholder: true, descKey: "productDescVentilation", image: "assets/products/clip-fan.webp" },
+  { id: "fan-02", category: "ventilation", brand: "D&Z Horti Selection", model: "Канальный вентилятор — 01", badge: "", power: "Модель уточняется", spectrum: "Диаметр по запросу", eac: false, placeholder: true, descKey: "productDescVentilation", image: "assets/products/inline-fan.webp" },
+  { id: "co2-01", category: "co2", brand: "Barbara Selection", model: "Регулятор давления CO₂", badge: "", power: "Модель уточняется", spectrum: "Поток по запросу", eac: false, placeholder: true, descKey: "productDescCo2", image: "assets/products/co2-regulator.webp" },
+  { id: "co2-02", category: "co2", brand: "Barbara Selection", model: "PPM-B1 CO₂-контроллер", badge: "", power: "Модель уточняется", spectrum: "Датчик и диапазон по запросу", eac: false, placeholder: true, descKey: "productDescCo2", image: "assets/products/co2-controller.webp" },
 ];
+
+const greatpharProducts = [
+  { id: "greatphar-dz22-500", category: "greatphar", brand: "Greatphar", model: "DZ22 500W", badge: "", power: "500 Вт", spectrum: "Quantum board", eac: false, placeholder: true, descKey: "greatProductDesc", image: "assets/products/greatphar-dz22-500.webp" },
+  { id: "greatphar-dz32-240", category: "greatphar", brand: "Greatphar", model: "DZ32 240W", badge: "", power: "240 Вт", spectrum: "Quantum board", eac: false, placeholder: true, descKey: "greatProductDesc", image: "assets/products/greatphar-dz32-240.webp" },
+];
+const allProducts = [...products, ...greatpharProducts];
 
 const initialLang = new URLSearchParams(location.search).get("lang");
 const state = {
@@ -401,7 +409,7 @@ function productMessage(product) {
 }
 
 function quoteMessage() {
-  const list = [...state.quote].map(id => products.find(p => p.id === id)).filter(Boolean);
+  const list = [...state.quote].map(id => allProducts.find(p => p.id === id)).filter(Boolean);
   if (state.lang === "ru") {
     return `Здравствуйте! Прошу прислать КП для гроушопа на следующие позиции:\n\n${list.map((p, i) => `${i + 1}. ${p.brand} ${p.model}`).join("\n")}\n\nГород: \nНазвание магазина: `;
   }
@@ -450,8 +458,7 @@ function headerHTML() {
   return `<header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#/home" aria-label="D&Z Horti">
-        <span class="brand-mark">D&Z</span>
-        <span class="brand-name">D&Z <span>Horti</span></span>
+        <img class="brand-logo" src="assets/brand/dz-horti-logo.png" alt="D&Z Horti" width="42" height="48">
       </a>
       <nav class="main-nav ${state.menu ? "open" : ""}" aria-label="Main navigation">
         ${links.map(key => `<a class="nav-link ${state.route === key ? "active" : ""}" href="#/${key}">${navT(key)}</a>`).join("")}
@@ -477,7 +484,7 @@ function topbarHTML() {
 function footerHTML() {
   return `<footer class="site-footer"><div class="container">
     <div class="footer-grid">
-      <div class="footer-brand"><a class="brand" href="#/home"><span class="brand-mark">D&Z</span><span class="brand-name">D&Z <span>Horti</span></span></a><p>${t("footerDesc")}</p></div>
+      <div class="footer-brand"><a class="brand" href="#/home"><img class="brand-logo footer-logo" src="assets/brand/dz-horti-logo.png" alt="D&Z Horti" width="50" height="57"></a><p>${t("footerDesc")}</p></div>
       <div class="footer-col"><h4>${t("footerCatalog")}</h4><a href="#/catalog">${navT("catalog")}</a><a href="#/catalog" data-filter-link="lighting">${t("catLighting")}</a><a href="#/catalog" data-filter-link="climate">${t("catClimate")}</a><a href="#/catalog" data-filter-link="ventilation">${t("catVentilation")}</a></div>
       <div class="footer-col"><h4>${t("footerCompany")}</h4><a href="#/trolmaster">TrolMaster</a><a href="#/greatphar">Greatphar</a><a href="#/wholesale">${navT("wholesale")}</a><a href="#/delivery">${navT("delivery")}</a><a href="#/contact">${navT("contact")}</a></div>
       <div class="footer-col footer-contact"><h4>${t("footerContact")}</h4><a href="${waLink(WA1, state.lang === "ru" ? "Здравствуйте! Пишу с сайта D&Z Horti." : "你好！我通过 D&Z Horti 网站咨询。")}" target="_blank" rel="noopener">WhatsApp +7 985 927-85-95</a><a href="${waLink(WA2, state.lang === "ru" ? "Здравствуйте! Пишу с сайта D&Z Horti." : "你好！我通过 D&Z Horti 网站咨询。")}" target="_blank" rel="noopener">WhatsApp +7 985 285-87-65</a><span style="color:rgba(255,255,255,.42);font-size:11px">${t("footerNote")}</span></div>
@@ -539,8 +546,8 @@ function categoriesHTML() {
 function productCardHTML(p) {
   const added = state.quote.has(p.id);
   const badgeKey = p.badge === "hit" ? "badgeHit" : p.badge === "new" ? "badgeNew" : "badgeSoon";
-  return `<article class="product-card ${p.placeholder ? "is-placeholder" : ""}">
-    <div class="product-visual">${productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : p.badge === "new" ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
+  return `<article class="product-card ${p.placeholder && !p.image ? "is-placeholder" : ""}">
+    <div class="product-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}" loading="lazy">` : productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : p.badge === "new" ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
     <div class="product-body">
       <span class="product-brand">${esc(p.brand)}</span>
       <h3 class="product-title">${esc(p.model)}</h3>
@@ -571,7 +578,7 @@ function trolBannerHTML() {
 
 function greatpharBannerHTML() {
   return `<section class="section" style="padding-top:0"><div class="container"><div class="greatphar-banner">
-    <div><div class="greatphar-wordmark">Great<span>phar</span></div><div class="section-kicker" style="color:var(--green)">${t("greatKicker")}</div><h2 class="section-title">${t("greatTitle")}</h2><p class="section-desc">${t("greatDesc")}</p><div class="hero-actions" style="margin-top:24px"><a class="btn btn-dark" href="#/greatphar">${t("greatCta")} ${icon("arrow", 16)}</a><a class="btn btn-outline" href="${waLink(WA1, state.lang === "ru" ? "Здравствуйте! Прошу прислать каталог Greatphar и условия для проекта." : "你好！请发送 Greatphar 产品目录和项目合作条件。")}" target="_blank" rel="noopener">${t("greatCta2")}</a></div></div>
+    <div><img class="greatphar-logo" src="assets/brand/greatphar-logo.png" alt="Greatphar" width="220" height="28"><div class="section-kicker" style="color:var(--green)">${t("greatKicker")}</div><h2 class="section-title">${t("greatTitle")}</h2><p class="section-desc">${t("greatDesc")}</p><div class="hero-actions" style="margin-top:24px"><a class="btn btn-dark" href="#/greatphar">${t("greatCta")} ${icon("arrow", 16)}</a><a class="btn btn-outline" href="${waLink(WA1, state.lang === "ru" ? "Здравствуйте! Прошу прислать каталог Greatphar и условия для проекта." : "你好！请发送 Greatphar 产品目录和项目合作条件。")}" target="_blank" rel="noopener">${t("greatCta2")}</a></div></div>
     <div class="greatphar-visual">${[["light", "LED", "Greenhouse"], ["layers", "Scale", "Commercial"], ["shield", "Support", "Project"]].map(([ic, a, b]) => `<div class="greatphar-mini">${icon(ic, 26)}<div><strong>${a}</strong><span>${b}</span></div></div>`).join("")}</div>
   </div></div></section>`;
 }
@@ -637,9 +644,9 @@ function trolmasterHTML() {
 
 function greatpharHTML() {
   const scenarios = [1, 2, 3];
-  const slots = [1, 2, 3].map(i => ({ id: `greatphar-${i}`, brand: "Greatphar", model: `${t("greatPendingModel")} 0${i}`, category: "lighting", power: t("specsPending"), spectrum: state.lang === "ru" ? "Теплица" : "温室", badge: "soon", placeholder: true, descKey: "greatPendingDesc", eac: false }));
+  const slots = greatpharProducts;
   const wa = waLink(WA1, state.lang === "ru" ? "Здравствуйте! Интересует проект LED-освещения теплицы Greatphar. Помогите, пожалуйста, с подбором." : "你好！我想咨询 Greatphar 蔬菜温室 LED 补光项目，请协助选型。");
-  return `<main><section class="page-hero" style="padding-bottom:0"><div class="container"><div class="trol-hero greatphar-hero"><div class="trol-hero-grid"><div><div class="greatphar-wordmark">Great<span>phar</span></div><div class="distributor-badge">${icon("light", 13)} ${t("greatKicker")}</div><h1>${t("greatTitle")}</h1><p>${t("greatDesc")}</p><div class="trol-actions"><a class="btn btn-green" href="${wa}" target="_blank" rel="noopener">${t("greatCta")} ${icon("arrow", 16)}</a><a class="btn btn-ghost-light" href="${waLink(WA1, state.lang === "ru" ? "Здравствуйте! Прошу прислать актуальный каталог Greatphar." : "你好！请发送 Greatphar 最新产品目录。")}" target="_blank" rel="noopener">${t("greatCta2")}</a></div></div><div class="greatphar-visual">${[["light", "LED", "Greenhouse"], ["layers", "Scale", "Commercial"], ["shield", "Support", "Project"]].map(([ic, a, b]) => `<div class="greatphar-mini">${icon(ic, 26)}<div><strong>${a}</strong><span>${b}</span></div></div>`).join("")}</div></div></div></div></section>
+  return `<main><section class="page-hero" style="padding-bottom:0"><div class="container"><div class="trol-hero greatphar-hero"><div class="trol-hero-grid"><div><img class="greatphar-logo" src="assets/brand/greatphar-logo.png" alt="Greatphar" width="220" height="28"><div class="distributor-badge">${icon("light", 13)} ${t("greatKicker")}</div><h1>${t("greatTitle")}</h1><p>${t("greatDesc")}</p><div class="trol-actions"><a class="btn btn-green" href="${wa}" target="_blank" rel="noopener">${t("greatCta")} ${icon("arrow", 16)}</a><a class="btn btn-ghost-light" href="${waLink(WA1, state.lang === "ru" ? "Здравствуйте! Прошу прислать актуальный каталог Greatphar." : "你好！请发送 Greatphar 最新产品目录。")}" target="_blank" rel="noopener">${t("greatCta2")}</a></div></div><div class="greatphar-visual">${[["light", "LED", "Greenhouse"], ["layers", "Scale", "Commercial"], ["shield", "Support", "Project"]].map(([ic, a, b]) => `<div class="greatphar-mini">${icon(ic, 26)}<div><strong>${a}</strong><span>${b}</span></div></div>`).join("")}</div></div></div></div></section>
     <section class="section"><div class="container"><div class="section-head"><div><div class="section-kicker">${t("greatScenariosKicker")}</div><h2 class="section-title">${t("greatScenariosTitle")}</h2></div></div><div class="system-grid">${scenarios.map(i => `<article class="system-card"><div class="system-icon">${icon(["light", "water", "layers"][i - 1], 26)}</div><h3>${t("greatScenario" + i)}</h3><p>${t("greatScenario" + i + "p")}</p></article>`).join("")}</div></div></section>
     <section class="section section-soft"><div class="container"><div class="section-head"><div><div class="section-kicker">${t("greatProductsKicker")}</div><h2 class="section-title">${t("greatProductsTitle")}</h2><p class="section-desc">${t("greatProductsDesc")}</p></div><a class="btn btn-dark" href="${wa}" target="_blank" rel="noopener">${t("greatCta2")} ${icon("arrow", 16)}</a></div><div class="product-grid">${slots.map(productCardHTML).join("")}</div><p class="form-note" style="margin-top:18px">${t("greatNote")}</p></div></section>
     <section class="section"><div class="container"><div class="section-head"><div><div class="section-kicker">B2B · Greatphar</div><h2 class="section-title">${t("greatSpecsTitle")}</h2></div></div><div class="benefit-grid">${[1,2,3].map(i => `<article class="benefit-card">${icon(["layers", "trol", "climate"][i - 1], 26)}<h3>${t("greatSpec" + i)}</h3><p>${t("greatSpec" + i + "p")}</p></article>`).join("")}</div></div></section>${ctaHTML()}
@@ -685,18 +692,18 @@ function renderModal() {
   document.body.classList.toggle("modal-open", Boolean(state.modal));
   if (!state.modal) { root.innerHTML = ""; return; }
   if (state.modal.type === "product") {
-    const p = products.find(x => x.id === state.modal.id);
+    const p = allProducts.find(x => x.id === state.modal.id);
     if (!p) { state.modal = null; root.innerHTML = ""; return; }
     const added = state.quote.has(p.id);
     const specs = state.lang === "ru"
       ? [["Мощность", p.power], ["Спектр / серия", p.spectrum], ["Напряжение", p.placeholder ? "Уточняется" : "220–240 В"], ["Документы", p.eac ? "EAC" : "По запросу"], ["Коробка / вес", "Уточняется"]]
       : [["功率", p.power], ["光谱 / 系列", p.spectrum], ["电压", p.placeholder ? "待确认" : "220–240 V"], ["文件", p.eac ? "EAC" : "按需提供"], ["箱规 / 毛重", "待补充"]];
-    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" role="dialog" aria-modal="true" aria-label="${esc(p.model)}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="product-modal-grid"><div class="modal-visual">${productArt(p.category)}${p.placeholder ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div><div class="modal-content"><span class="product-brand">${esc(p.brand)}</span><h2>${esc(p.model)}</h2><p class="modal-desc">${t(p.descKey)}</p><div class="modal-spec-table">${specs.map(([k,v]) => `<div class="modal-spec-row"><span>${k}</span><strong>${esc(v)}</strong></div>`).join("")}</div><div class="modal-actions"><a class="btn btn-green" href="${waLink(WA1, productMessage(p))}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("priceRequest")}</a><button class="btn btn-outline" data-quote="${p.id}">${icon(added ? "check" : "bag", 16)} ${added ? t("addedQuote") : t("addQuote")}</button></div><p class="modal-note">${t("topbarNote")}</p></div></div></div></div>`;
+    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" role="dialog" aria-modal="true" aria-label="${esc(p.model)}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="product-modal-grid"><div class="modal-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}">` : productArt(p.category)}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div><div class="modal-content"><span class="product-brand">${esc(p.brand)}</span><h2>${esc(p.model)}</h2><p class="modal-desc">${t(p.descKey)}</p><div class="modal-spec-table">${specs.map(([k,v]) => `<div class="modal-spec-row"><span>${k}</span><strong>${esc(v)}</strong></div>`).join("")}</div><div class="modal-actions"><a class="btn btn-green" href="${waLink(WA1, productMessage(p))}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("priceRequest")}</a><button class="btn btn-outline" data-quote="${p.id}">${icon(added ? "check" : "bag", 16)} ${added ? t("addedQuote") : t("addQuote")}</button></div><p class="modal-note">${t("topbarNote")}</p></div></div></div></div>`;
   } else if (state.modal.type === "login") {
     root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:520px" role="dialog" aria-modal="true" aria-label="${t("partnerTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("partnerTitle")}</h2><p>${t("partnerDesc")}</p><form id="partner-access-form" style="margin-top:22px"><div class="field"><label>${t("partnerEmail")}</label><input name="email" type="email" required /></div><div class="field" style="margin-top:12px"><label>${t("partnerPassword")}</label><input name="password" type="password" minlength="4" required /></div><button class="btn btn-green btn-block" type="submit" style="margin-top:16px">${t("partnerSubmit")} ${icon("arrow", 16)}</button><p class="form-note">${t("partnerNote")}</p></form></div></div></div>`;
   } else if (state.modal.type === "quote") {
-    const list = [...state.quote].map(id => products.find(p => p.id === id)).filter(Boolean);
-    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:640px" role="dialog" aria-modal="true" aria-label="${t("quoteTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("quoteTitle")}</h2><p>${t("quoteDesc")}</p>${list.length ? `<div class="quote-list">${list.map(p => `<div class="quote-item"><div class="quote-item-visual">${productArt(p.category)}</div><div><strong>${esc(p.model)}</strong><span>${esc(p.brand)} · ${t("priceRequest")}</span></div><button data-quote="${p.id}" aria-label="Remove">${icon("trash")}</button></div>`).join("")}</div><a class="btn btn-green btn-block" href="${waLink(WA1, quoteMessage())}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("quoteSend")}</a><button class="btn btn-outline btn-block" data-clear-quote style="margin-top:9px">${t("quoteClear")}</button>` : `<div class="quote-empty">${t("quoteEmpty")}</div><a class="btn btn-dark btn-block" href="#/catalog" data-close-modal style="margin-top:14px">${navT("catalog")} ${icon("arrow", 16)}</a>`}</div></div></div>`;
+    const list = [...state.quote].map(id => allProducts.find(p => p.id === id)).filter(Boolean);
+    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:640px" role="dialog" aria-modal="true" aria-label="${t("quoteTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("quoteTitle")}</h2><p>${t("quoteDesc")}</p>${list.length ? `<div class="quote-list">${list.map(p => `<div class="quote-item"><div class="quote-item-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}">` : productArt(p.category)}</div><div><strong>${esc(p.model)}</strong><span>${esc(p.brand)} · ${t("priceRequest")}</span></div><button data-quote="${p.id}" aria-label="Remove">${icon("trash")}</button></div>`).join("")}</div><a class="btn btn-green btn-block" href="${waLink(WA1, quoteMessage())}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("quoteSend")}</a><button class="btn btn-outline btn-block" data-clear-quote style="margin-top:9px">${t("quoteClear")}</button>` : `<div class="quote-empty">${t("quoteEmpty")}</div><a class="btn btn-dark btn-block" href="#/catalog" data-close-modal style="margin-top:14px">${navT("catalog")} ${icon("arrow", 16)}</a>`}</div></div></div>`;
   }
 }
 
@@ -711,7 +718,7 @@ function saveQuote() {
 }
 
 function toggleQuote(id) {
-  const p = products.find(x => x.id === id);
+  const p = allProducts.find(x => x.id === id);
   if (!p) return;
   if (state.quote.has(id)) { state.quote.delete(id); toast(t("toastRemoved")); }
   else { state.quote.add(id); toast(t("toastAdded"), true); }
