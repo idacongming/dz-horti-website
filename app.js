@@ -67,7 +67,7 @@ const dict = {
     featuredTitle: "Светильники для разных форматов",
     featuredDesc: "От компактных моделей для небольших зон до мощных систем с FR и UV.",
     allProducts: "Весь каталог",
-    badgeHit: "Хит", badgeNew: "Новинка", badgeSoon: "Скоро", photoSoon: "Фото скоро",
+    badgeHit: "Хит", badgeHot: "Hot", badgeNew: "Новинка", badgeSoon: "Скоро", photoSoon: "Фото скоро",
     priceRequest: "Цена по запросу",
     details: "Подробнее",
     addQuote: "В список КП",
@@ -225,7 +225,7 @@ const dict = {
     featuredTitle: "不同规模空间，都有对应的灯具",
     featuredDesc: "从小空间走量款，到带 FR / UV 的高端组合。",
     allProducts: "查看全部产品",
-    badgeHit: "热销", badgeNew: "新品", badgeSoon: "待补充", photoSoon: "图片待补充",
+    badgeHit: "热销", badgeHot: "Hot", badgeNew: "新品", badgeSoon: "待补充", photoSoon: "图片待补充",
     priceRequest: "价格需询价",
     details: "查看详情",
     addQuote: "加入询价清单",
@@ -349,6 +349,15 @@ const dict = {
 
 const products = [
   {
+    id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "hot", power: "900 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz18-800-uv.webp",
+    shortRu: "Два канала: 800 Вт Full Spectrum + FR и отдельный UV на 100 Вт. PPF 2240 мкмоль/с.",
+    shortZh: "双通道设计：800W 全光谱 + 远红，另配 100W 独立 UV，PPF 2240 μmol/s。",
+    descRu: "Двухканальный светильник DZ18 Grow Start: 800 Вт Full Spectrum с FR и отдельный канал UV на 100 Вт. Три варианта спектра, независимый димминг и управление 0–10 В / 6P4C. Вход 200–277 В; PPF 2240 мкмоль/с; эффективность 2,8 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ18 Grow Start 双通道补光灯：800W 全光谱 + 远红，以及 100W 独立 UV 通道。支持三种光谱方案、独立调光和 0–10V / 6P4C 控制。输入 200–277V，PPF 2240 μmol/s，光效 2.8 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "900 Вт макс."], ["Каналы", "800W Full + FR · 100W UV"], ["PPF / эффективность", "2240 мкмоль/с · 2,8 мкмоль/Дж"], ["Напряжение", "200–277 В"], ["Габариты / вес", "1105 × 1060 × 38 мм · 10 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "900W 最大"], ["通道", "800W 全光谱 + 远红 · 100W UV"], ["PPF / 光效", "2240 μmol/s · 2.8 μmol/J"], ["电压", "200–277V"], ["尺寸 / 净重", "1105 × 1060 × 38mm · 10kg"], ["认证", "CE · EAC"]]
+  },
+  {
     id: "dz58-150", category: "lighting", brand: "D&Z Horti", model: "DZ58 150W", badge: "hit", power: "150 Вт", spectrum: "Full spectrum", eac: true, featured: true, image: "assets/products/dz58-150.webp",
     shortRu: "Полноспектральный светильник с ручным диммером и управлением 0–10 В. PPF 405 мкмоль/с.",
     shortZh: "全光谱植物补光灯，支持手动调光与 0–10V 控制，PPF 405 μmol/s。",
@@ -383,15 +392,6 @@ const products = [
     descZh: "DZ29 Pro 三通道植物补光灯：900W 全光谱、50W 远红和 50W UV，提供六种光谱组合，支持通道独立调光及 0–10V / 6P4C 控制，可用于商业种植区分组控制。输入 220–240V，PPF 2520 μmol/s，光效 2.8 μmol/J，采用铝制散热片和 180° 折叠结构，IP54，质保 3 年。",
     specsRu: [["Мощность", "1000 Вт макс."], ["Каналы", "900W Full + 50W FR + 50W UV"], ["PPF / эффективность", "2520 мкмоль/с · 2,8 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Габариты / вес", "1110 × 1070 × 70 мм · 16,8 кг"], ["Документы", "CE · EAC"]],
     specsZh: [["功率", "1000W 最大"], ["通道", "900W 全光谱 + 50W 远红 + 50W UV"], ["PPF / 光效", "2520 μmol/s · 2.8 μmol/J"], ["电压", "220–240V"], ["尺寸 / 净重", "1110 × 1070 × 70mm · 16.8kg"], ["认证", "CE · EAC"]]
-  },
-  {
-    id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "", power: "900 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz18-800-uv.webp",
-    shortRu: "Два канала: 800 Вт Full Spectrum + FR и отдельный UV на 100 Вт. PPF 2240 мкмоль/с.",
-    shortZh: "双通道设计：800W 全光谱 + 远红，另配 100W 独立 UV，PPF 2240 μmol/s。",
-    descRu: "Двухканальный светильник DZ18 Grow Start: 800 Вт Full Spectrum с FR и отдельный канал UV на 100 Вт. Три варианта спектра, независимый димминг и управление 0–10 В / 6P4C. Вход 200–277 В; PPF 2240 мкмоль/с; эффективность 2,8 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
-    descZh: "DZ18 Grow Start 双通道补光灯：800W 全光谱 + 远红，以及 100W 独立 UV 通道。支持三种光谱方案、独立调光和 0–10V / 6P4C 控制。输入 200–277V，PPF 2240 μmol/s，光效 2.8 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
-    specsRu: [["Мощность", "900 Вт макс."], ["Каналы", "800W Full + FR · 100W UV"], ["PPF / эффективность", "2240 мкмоль/с · 2,8 мкмоль/Дж"], ["Напряжение", "200–277 В"], ["Габариты / вес", "1105 × 1060 × 38 мм · 10 кг"], ["Документы", "CE · EAC"]],
-    specsZh: [["功率", "900W 最大"], ["通道", "800W 全光谱 + 远红 · 100W UV"], ["PPF / 光效", "2240 μmol/s · 2.8 μmol/J"], ["电压", "200–277V"], ["尺寸 / 净重", "1105 × 1060 × 38mm · 10kg"], ["认证", "CE · EAC"]]
   },
   {
     id: "dz19-800", category: "lighting", brand: "D&Z Horti", model: "DZ19 800W + 60W FR + 60W UV", badge: "new", power: "920 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz19-800.webp",
@@ -666,28 +666,36 @@ function pillarsHTML() {
 
 function categoriesHTML() {
   const cats = [
-    ["lighting", "light", "catLighting", "catLightingCount", false],
-    ["climate", "climate", "catClimate", "catClimateCount", false],
-    ["ventilation", "fan", "catVentilation", "catVentilationCount", false],
-    ["irrigation", "water", "catIrrigation", "catIrrigationCount", false],
-    ["co2", "co2", "catCo2", "catCo2Count", false],
-    ["trolmaster", "trol", "catTrol", "catTrolCount", true],
-    ["greatphar", "light", "catGreatphar", "catGreatpharCount", false],
+    ["lighting", "light", "catLighting", "catLightingCount"],
+    ["climate", "climate", "catClimate", "catClimateCount"],
+    ["ventilation", "fan", "catVentilation", "catVentilationCount"],
+    ["irrigation", "water", "catIrrigation", "catIrrigationCount"],
+    ["co2", "co2", "catCo2", "catCo2Count"],
+    ["trolmaster", "trol", "catTrol", "catTrolCount"],
+    ["greatphar", "light", "catGreatphar", "catGreatpharCount"],
   ];
+  const thumbs = {
+    lighting: "assets/products/dz18-800-uv.webp",
+    climate: "assets/products/controller-01.webp",
+    ventilation: "assets/products/clip-fan.webp",
+    co2: "assets/products/co2-regulator.webp",
+    greatphar: "assets/products/greatphar-gp600pro.webp"
+  };
   return `<section class="section section-soft"><div class="container">
     <div class="section-head"><div><div class="section-kicker">${t("categoriesKicker")}</div><h2 class="section-title">${t("categoriesTitle")}</h2></div><p class="section-desc">${t("categoriesDesc")}</p></div>
-    <div class="category-grid">${cats.map(([key, ic, title, count, featured]) => {
+    <div class="category-grid">${cats.map(([key, ic, title, count]) => {
       const href = key === "trolmaster" ? "#/trolmaster" : key === "greatphar" ? "#/greatphar" : key === "irrigation" ? "#/contact" : `#/catalog`;
-      return `<a class="category-card ${featured ? "featured" : ""}" href="${href}" ${["lighting","climate","ventilation","co2"].includes(key) ? `data-filter-link="${key}"` : ""}><div><div class="category-art">${icon(ic, 30)}</div><h3>${t(title)}</h3></div><div class="category-meta"><span class="category-count">${t(count)}</span><span class="category-arrow">${icon("arrow", 17)}</span></div></a>`;
+      const thumb = thumbs[key] ? `<img src="${thumbs[key]}" alt="" loading="lazy">` : icon(ic, 34);
+      return `<a class="category-card" href="${href}" ${["lighting","climate","ventilation","co2"].includes(key) ? `data-filter-link="${key}"` : ""}><div class="category-thumb">${thumb}</div><div class="category-info"><h3>${t(title)}</h3><div class="category-meta"><span class="category-count">${t(count)}</span><span class="category-arrow">${icon("arrow", 17)}</span></div></div></a>`;
     }).join("")}</div>
   </div></section>`;
 }
 
 function productCardHTML(p) {
   const added = state.quote.has(p.id);
-  const badgeKey = p.badge === "hit" ? "badgeHit" : p.badge === "new" ? "badgeNew" : "badgeSoon";
+  const badgeKey = p.badge === "hot" ? "badgeHot" : p.badge === "hit" ? "badgeHit" : p.badge === "new" ? "badgeNew" : "badgeSoon";
   return `<article class="product-card ${p.placeholder && !p.image ? "is-placeholder" : ""}">
-    <div class="product-visual">${p.image ? `<img src="${p.image}" alt="${esc(modelText(p))}" loading="lazy">` : productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : p.badge === "new" ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
+    <div class="product-visual">${p.image ? `<img src="${p.image}" alt="${esc(modelText(p))}" loading="lazy">` : productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : ["new", "hot"].includes(p.badge) ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
     <div class="product-body">
       <span class="product-brand">${esc(p.brand)}</span>
       <h3 class="product-title">${esc(modelText(p))}</h3>
@@ -745,8 +753,10 @@ function ctaHTML() {
 function homeHTML() {
   return `<main>
     <section class="hero"><div class="container"><div class="hero-shell">
+      <img class="hero-photo" src="assets/products/hero-family.webp" alt="${state.lang === "ru" ? "Гроутенты, освещение и контроллеры D&Z Horti" : "D&Z Horti 种植帐篷、灯具与控制器全家福"}" fetchpriority="high">
+      <div class="hero-shade"></div>
       <div class="hero-content"><span class="eyebrow eyebrow-pill">${t("heroEyebrow")}</span><h1><span class="hero-brand">D&Z Horti</span> — ${state.lang === "ru" ? "комплексные решения для гроушопов: подберём, укомплектуем и доставим со склада в Москве." : "为种植商店提供一站式配套方案：选品、配套，并从莫斯科仓发货。"}</h1><p class="hero-sub">${t("heroSub")}</p><div class="hero-actions"><a class="btn btn-green" href="#/catalog">${t("heroCta1")} ${icon("arrow", 17)}</a><button class="btn btn-ghost-light" data-open-quote>${t("heroCta2")} ${icon("document", 16)}</button></div><div class="hero-note">${icon("shield", 14)} ${t("heroNote")}</div></div>
-      <div class="hero-visual">${heroArt()}</div><div class="hero-sticker"><div class="trust-icon" style="background:rgba(5,218,84,.16);color:#05DA54">${icon("pin")}</div><div><strong>${t("heroStickerTitle")}</strong><span>${t("heroStickerText")}</span></div></div>
+      <div class="hero-sticker"><div class="trust-icon" style="background:rgba(5,218,84,.16);color:#05DA54">${icon("pin")}</div><div><strong>${t("heroStickerTitle")}</strong><span>${t("heroStickerText")}</span></div></div>
     </div>${trustHTML()}</div></section>
     ${pillarsHTML()}${categoriesHTML()}${featuredHTML()}${trolBannerHTML()}${greatpharBannerHTML()}${stepsHTML()}${wholesaleHomeHTML()}${ctaHTML()}
   </main>`;
