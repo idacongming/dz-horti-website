@@ -61,8 +61,8 @@ const dict = {
     categoriesKicker: "Каталог",
     categoriesTitle: "Всё, что нужно гроушопу",
     categoriesDesc: "Начните с одной категории или соберите комплексное решение.",
-    catLighting: "Освещение", catClimate: "Климат", catVentilation: "Вентиляция", catIrrigation: "Полив и питание", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
-    catLightingCount: "8 моделей", catClimateCount: "2 позиции", catVentilationCount: "2 позиции", catIrrigationCount: "Скоро", catCo2Count: "2 позиции", catTrolCount: "Официальный дистрибьютор", catGreatpharCount: "LED для теплиц",
+    catLighting: "Освещение", catClimate: "Контроллер", catVentilation: "Вентиляция", catIrrigation: "Полив и питание", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
+    catLightingCount: "8 моделей", catClimateCount: "1 позиция", catVentilationCount: "2 позиции", catIrrigationCount: "Скоро", catCo2Count: "2 позиции", catTrolCount: "Официальный дистрибьютор", catGreatpharCount: "LED для теплиц",
     featuredKicker: "D&Z Horti Lighting",
     featuredTitle: "Светильники для разных форматов",
     featuredDesc: "От компактных моделей для небольших зон до мощных систем с FR и UV.",
@@ -106,7 +106,7 @@ const dict = {
     catalogKicker: "Каталог D&Z Horti",
     catalogTitle: "Каталог для гроушопа",
     catalogDesc: "8 моделей освещения D&Z Horti, контроллеры, вентиляция и оборудование CO₂. Фото добавлены; точные характеристики и наличие подтверждает менеджер.",
-    filterAll: "Все", filterLighting: "Освещение", filterClimate: "Климат", filterVentilation: "Вентиляция", filterCo2: "CO₂",
+    filterAll: "Все", filterLighting: "Освещение", filterClimate: "Контроллер", filterVentilation: "Вентиляция", filterCo2: "CO₂",
     searchPlaceholder: "Поиск по модели или категории",
     noResults: "По вашему запросу ничего не найдено.",
     modelPending: "Модель уточняется",
@@ -143,8 +143,8 @@ const dict = {
     greatScenario3: "Масштаб объекта", greatScenario3p: "Комплектация с учётом площади, высоты монтажа, количества секций и электроснабжения.",
     greatProductsKicker: "Продукция",
     greatProductsTitle: "Модели Greatphar для теплиц",
-    greatProductsDesc: "Представляем DZ22 и DZ32 для проектов дополнительного освещения. Полные характеристики, спектральные данные и схемы монтажа предоставим под выбранную модель.",
-    greatProductDesc: "Светильник Greatphar для коммерческих теплиц. Подберём мощность и комплектацию под площадь, культуру и условия монтажа.",
+    greatProductsDesc: "Представляем GP-600pro и GP-1000pro для проектов дополнительного освещения. Доступны одно- и двухканальные исполнения, внешний драйвер и управление 0–10 В / Bluetooth.",
+    greatProductDesc: "Профессиональный светильник Greatphar для теплиц: внешний драйвер, управление 0–10 В / Bluetooth, IP65 и широкий угол рассеивания 135° × 110°. Модель и комплектацию подберём под параметры объекта.",
     greatSpecsTitle: "Что уточним для подбора",
     greatSpec1: "Площадь и культура", greatSpec1p: "Тип теплицы, культура, стадия роста и целевой режим освещения.",
     greatSpec2: "Монтаж и электрика", greatSpec2p: "Высота подвеса, шаг установки, напряжение и доступная мощность.",
@@ -219,8 +219,8 @@ const dict = {
     categoriesKicker: "产品目录",
     categoriesTitle: "种植商店需要的，这里都有",
     categoriesDesc: "可以从一个品类开始，也可以直接做整套配套。",
-    catLighting: "照明", catClimate: "环境控制", catVentilation: "通风", catIrrigation: "灌溉水肥", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
-    catLightingCount: "8 个型号", catClimateCount: "2 款产品", catVentilationCount: "2 款产品", catIrrigationCount: "即将上线", catCo2Count: "2 款产品", catTrolCount: "官方分销商", catGreatpharCount: "温室 LED 补光",
+    catLighting: "照明", catClimate: "控制器", catVentilation: "通风", catIrrigation: "灌溉水肥", catCo2: "CO₂", catTrol: "TrolMaster", catGreatphar: "Greatphar",
+    catLightingCount: "8 个型号", catClimateCount: "1 款产品", catVentilationCount: "2 款产品", catIrrigationCount: "即将上线", catCo2Count: "2 款产品", catTrolCount: "官方分销商", catGreatpharCount: "温室 LED 补光",
     featuredKicker: "D&Z Horti 自有灯具",
     featuredTitle: "不同规模空间，都有对应的灯具",
     featuredDesc: "从小空间走量款，到带 FR / UV 的高端组合。",
@@ -264,7 +264,7 @@ const dict = {
     catalogKicker: "D&Z Horti 产品目录",
     catalogTitle: "种植商店产品目录",
     catalogDesc: "8 款 D&Z Horti 灯具，以及控制器、通风和 CO₂ 设备。图片已补齐，准确参数与库存由业务员确认。",
-    filterAll: "全部", filterLighting: "照明", filterClimate: "环境控制", filterVentilation: "通风", filterCo2: "CO₂",
+    filterAll: "全部", filterLighting: "照明", filterClimate: "控制器", filterVentilation: "通风", filterCo2: "CO₂",
     searchPlaceholder: "搜索型号或品类",
     noResults: "没有找到匹配的产品。",
     modelPending: "型号待确认",
@@ -301,8 +301,8 @@ const dict = {
     greatScenario3: "大型温室项目", greatScenario3p: "结合面积、安装高度、分区数量和供电条件进行配套。",
     greatProductsKicker: "产品资料",
     greatProductsTitle: "Greatphar 温室补光产品",
-    greatProductsDesc: "已加入 DZ22 与 DZ32 两款温室补光产品。完整参数、光谱数据和安装方案将按选型提供。",
-    greatProductDesc: "Greatphar 商业温室补光灯具，将根据面积、作物和安装条件确认适配功率与配套方案。",
+    greatProductsDesc: "已加入 GP-600pro 与 GP-1000pro 两款温室补光产品，支持单通道或双通道版本、外置电源及 0–10V / 蓝牙控制。",
+    greatProductDesc: "Greatphar 专业温室补光灯，配备外置电源、0–10V / 蓝牙控制、IP65 防护和 135° × 110° 配光。将根据种植空间确认型号、通道和配套方案。",
     greatSpecsTitle: "选型前需要确认的信息",
     greatSpec1: "面积与作物", greatSpec1p: "温室类型、种植作物、生长阶段和目标补光时长。",
     greatSpec2: "安装与供电", greatSpec2p: "安装高度、灯具排布间距、电压和可用功率。",
@@ -348,25 +348,144 @@ const dict = {
 };
 
 const products = [
-  { id: "dz58-150", category: "lighting", brand: "D&Z Horti", model: "DZ58 150W", badge: "hit", power: "150 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-150.webp" },
-  { id: "dz58-250", category: "lighting", brand: "D&Z Horti", model: "DZ58 250W", badge: "hit", power: "250 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-250.webp" },
-  { id: "dz58-360", category: "lighting", brand: "D&Z Horti", model: "DZ58 360W", badge: "", power: "360 Вт", spectrum: "Full spectrum", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz58-360.webp" },
-  { id: "dz29-1000", category: "lighting", brand: "D&Z Horti", model: "DZ29 1000W PRO", badge: "new", power: "1000 Вт", spectrum: "PRO", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz29-1000-pro.webp" },
-  { id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "", power: "800 + 100 Вт", spectrum: "UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz18-800-uv.webp" },
-  { id: "dz19-800", category: "lighting", brand: "D&Z Horti", model: "DZ19 800W + 60W FR + 60W UV", badge: "new", power: "800 + 60 + 60 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-800.webp" },
-  { id: "dz19-1000", category: "lighting", brand: "D&Z Horti", model: "DZ19 1000W + 100W FR + 100W UV", badge: "", power: "1000 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-1000.webp" },
-  { id: "dz19-1200", category: "lighting", brand: "D&Z Horti", model: "DZ19 1200W + 100W FR + 100W UV", badge: "", power: "1200 + 100 + 100 Вт", spectrum: "FR + UV", eac: true, featured: true, descKey: "productDescLight", image: "assets/products/dz19-1200.webp" },
-  { id: "climate-01", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер освещения — 01", badge: "", power: "Модель уточняется", spectrum: "Параметры уточняются", eac: false, placeholder: true, descKey: "productDescClimate", image: "assets/products/controller-01.webp" },
-  { id: "climate-02", category: "climate", brand: "D&Z Horti Selection", model: "Контроллер освещения — 02", badge: "", power: "Модель уточняется", spectrum: "Параметры уточняются", eac: false, placeholder: true, descKey: "productDescClimate", image: "assets/products/controller-02.webp" },
-  { id: "fan-01", category: "ventilation", brand: "D&Z Horti Selection", model: "Клипсовый вентилятор — 01", badge: "", power: "Модель уточняется", spectrum: "Воздухопоток по запросу", eac: false, placeholder: true, descKey: "productDescVentilation", image: "assets/products/clip-fan.webp" },
-  { id: "fan-02", category: "ventilation", brand: "D&Z Horti Selection", model: "Канальный вентилятор — 01", badge: "", power: "Модель уточняется", spectrum: "Диаметр по запросу", eac: false, placeholder: true, descKey: "productDescVentilation", image: "assets/products/inline-fan.webp" },
-  { id: "co2-01", category: "co2", brand: "Barbara Selection", model: "Регулятор давления CO₂", badge: "", power: "Модель уточняется", spectrum: "Поток по запросу", eac: false, placeholder: true, descKey: "productDescCo2", image: "assets/products/co2-regulator.webp" },
-  { id: "co2-02", category: "co2", brand: "Barbara Selection", model: "PPM-B1 CO₂-контроллер", badge: "", power: "Модель уточняется", spectrum: "Датчик и диапазон по запросу", eac: false, placeholder: true, descKey: "productDescCo2", image: "assets/products/co2-controller.webp" },
+  {
+    id: "dz58-150", category: "lighting", brand: "D&Z Horti", model: "DZ58 150W", badge: "hit", power: "150 Вт", spectrum: "Full spectrum", eac: true, featured: true, image: "assets/products/dz58-150.webp",
+    shortRu: "Полноспектральный светильник с ручным диммером и управлением 0–10 В. PPF 405 мкмоль/с.",
+    shortZh: "全光谱植物补光灯，支持手动调光与 0–10V 控制，PPF 405 μmol/s。",
+    descRu: "Надёжный встроенный источник питания в едином корпусе. Полноспектральный LED с ручным диммером и управлением 0–10 В / 6P4C. Подходит для вегетации и цветения. Вход 220–240 В; PPF 405 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Высота монтажа 20–60 см над растениями, ресурс L90 > 50 000 часов, IP54, гарантия 3 года.",
+    descZh: "采用耐用可靠的一体式电源设计，配备全光谱 LED、手动调光及 0–10V / 6P4C 控制，适用于营养生长和开花阶段。输入 220–240V，PPF 405 μmol/s，光效 2.70 μmol/J，配光角度 120°，建议安装高度距植株 20–60cm，L90 寿命 >50,000 小时，IP54，质保 3 年。",
+    specsRu: [["Мощность", "150 Вт макс."], ["PPF / эффективность", "405 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Диммирование", "OFF / 60 / 90 / 120 / 150 Вт / EXT"], ["Габариты / вес", "380 × 380 × 38 мм · 2,0 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "150W 最大"], ["PPF / 光效", "405 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["调光", "OFF / 60 / 90 / 120 / 150W / EXT"], ["尺寸 / 净重", "380 × 380 × 38mm · 2.0kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz58-250", category: "lighting", brand: "D&Z Horti", model: "DZ58 250W", badge: "hit", power: "250 Вт", spectrum: "Full spectrum", eac: true, featured: true, image: "assets/products/dz58-250.webp",
+    shortRu: "Полноспектральный светильник с ручным диммером и управлением 0–10 В. PPF 675 мкмоль/с.",
+    shortZh: "全光谱植物补光灯，支持手动调光与 0–10V 控制，PPF 675 μmol/s。",
+    descRu: "Надёжный встроенный источник питания в едином корпусе. Полноспектральный LED с ручным диммером и управлением 0–10 В / 6P4C. Подходит для вегетации и цветения. Вход 220–240 В; PPF 675 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Высота монтажа 20–60 см, ресурс L90 > 50 000 часов, IP54, гарантия 3 года.",
+    descZh: "耐用可靠的一体式电源设计，全光谱 LED，支持手动调光与 0–10V / 6P4C 控制，适用于营养生长和开花阶段。输入 220–240V，PPF 675 μmol/s，光效 2.70 μmol/J，配光角度 120°，建议安装高度 20–60cm，L90 寿命 >50,000 小时，IP54，质保 3 年。",
+    specsRu: [["Мощность", "250 Вт макс."], ["PPF / эффективность", "675 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Диммирование", "OFF / 100 / 150 / 200 / 250 Вт / EXT"], ["Габариты / вес", "380 × 580 × 38 мм · 2,8 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "250W 最大"], ["PPF / 光效", "675 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["调光", "OFF / 100 / 150 / 200 / 250W / EXT"], ["尺寸 / 净重", "380 × 580 × 38mm · 2.8kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz58-360", category: "lighting", brand: "D&Z Horti", model: "DZ58 360W", badge: "", power: "360 Вт", spectrum: "Full spectrum", eac: true, featured: true, image: "assets/products/dz58-360.webp",
+    shortRu: "Полноспектральный светильник с ручным диммером и управлением 0–10 В. PPF 972 мкмоль/с.",
+    shortZh: "全光谱植物补光灯，支持手动调光与 0–10V 控制，PPF 972 μmol/s。",
+    descRu: "Надёжный встроенный источник питания в едином корпусе. Полноспектральный LED с ручным диммером и управлением 0–10 В / 6P4C. Подходит для вегетации и цветения. Вход 220–240 В; PPF 972 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Высота монтажа 20–60 см, ресурс L90 > 50 000 часов, IP54, гарантия 3 года.",
+    descZh: "耐用可靠的一体式电源设计，全光谱 LED，支持手动调光与 0–10V / 6P4C 控制，适用于营养生长和开花阶段。输入 220–240V，PPF 972 μmol/s，光效 2.70 μmol/J，配光角度 120°，建议安装高度 20–60cm，L90 寿命 >50,000 小时，IP54，质保 3 年。",
+    specsRu: [["Мощность", "360 Вт макс."], ["PPF / эффективность", "972 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Диммирование", "OFF / 150 / 220 / 290 / 360 Вт / EXT"], ["Габариты / вес", "580 × 580 × 38 мм · 4,0 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "360W 最大"], ["PPF / 光效", "972 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["调光", "OFF / 150 / 220 / 290 / 360W / EXT"], ["尺寸 / 净重", "580 × 580 × 38mm · 4.0kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz29-1000", category: "lighting", brand: "D&Z Horti", model: "DZ29 1000W PRO", badge: "new", power: "1000 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz29-1000-pro.webp",
+    shortRu: "Три канала: 900 Вт Full Spectrum, 50 Вт FR и 50 Вт UV. Шесть спектральных комбинаций.",
+    shortZh: "三通道独立调光：900W 全光谱、50W 远红与 50W UV，支持六种光谱组合。",
+    descRu: "Трёхканальный светильник DZ29 Pro: 900 Вт Full Spectrum, 50 Вт FR и 50 Вт UV. Шесть готовых спектральных комбинаций, независимый димминг каналов и управление 0–10 В / 6P4C. Подходит для группового управления коммерческих зон. Вход 220–240 В; PPF 2520 мкмоль/с; эффективность 2,8 мкмоль/Дж; алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ29 Pro 三通道植物补光灯：900W 全光谱、50W 远红和 50W UV，提供六种光谱组合，支持通道独立调光及 0–10V / 6P4C 控制，可用于商业种植区分组控制。输入 220–240V，PPF 2520 μmol/s，光效 2.8 μmol/J，采用铝制散热片和 180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "1000 Вт макс."], ["Каналы", "900W Full + 50W FR + 50W UV"], ["PPF / эффективность", "2520 мкмоль/с · 2,8 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Габариты / вес", "1110 × 1070 × 70 мм · 16,8 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "1000W 最大"], ["通道", "900W 全光谱 + 50W 远红 + 50W UV"], ["PPF / 光效", "2520 μmol/s · 2.8 μmol/J"], ["电压", "220–240V"], ["尺寸 / 净重", "1110 × 1070 × 70mm · 16.8kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz18-800", category: "lighting", brand: "D&Z Horti", model: "DZ18 800W + 100W UV", badge: "", power: "900 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz18-800-uv.webp",
+    shortRu: "Два канала: 800 Вт Full Spectrum + FR и отдельный UV на 100 Вт. PPF 2240 мкмоль/с.",
+    shortZh: "双通道设计：800W 全光谱 + 远红，另配 100W 独立 UV，PPF 2240 μmol/s。",
+    descRu: "Двухканальный светильник DZ18 Grow Start: 800 Вт Full Spectrum с FR и отдельный канал UV на 100 Вт. Три варианта спектра, независимый димминг и управление 0–10 В / 6P4C. Вход 200–277 В; PPF 2240 мкмоль/с; эффективность 2,8 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ18 Grow Start 双通道补光灯：800W 全光谱 + 远红，以及 100W 独立 UV 通道。支持三种光谱方案、独立调光和 0–10V / 6P4C 控制。输入 200–277V，PPF 2240 μmol/s，光效 2.8 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "900 Вт макс."], ["Каналы", "800W Full + FR · 100W UV"], ["PPF / эффективность", "2240 мкмоль/с · 2,8 мкмоль/Дж"], ["Напряжение", "200–277 В"], ["Габариты / вес", "1105 × 1060 × 38 мм · 10 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "900W 最大"], ["通道", "800W 全光谱 + 远红 · 100W UV"], ["PPF / 光效", "2240 μmol/s · 2.8 μmol/J"], ["电压", "200–277V"], ["尺寸 / 净重", "1105 × 1060 × 38mm · 10kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz19-800", category: "lighting", brand: "D&Z Horti", model: "DZ19 800W + 60W FR + 60W UV", badge: "new", power: "920 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz19-800.webp",
+    shortRu: "Три независимых канала: 800 Вт Full Spectrum, 60 Вт FR и 60 Вт UV. PPF 2160 мкмоль/с.",
+    shortZh: "三通道独立调光：800W 全光谱、60W 远红与 60W UV，PPF 2160 μmol/s。",
+    descRu: "Трёхканальный светильник DZ19: 800 Вт Full Spectrum, 60 Вт FR и 60 Вт UV. Шесть спектральных комбинаций, независимый димминг и управление 0–10 В / 6P4C. Вход 220–240 В; PPF 2160 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ19 三通道植物补光灯：800W 全光谱、60W 远红和 60W UV，支持六种光谱组合、通道独立调光及 0–10V / 6P4C 控制。输入 220–240V，PPF 2160 μmol/s，光效 2.70 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "920 Вт макс."], ["Каналы", "800W Full + 60W FR + 60W UV"], ["PPF / эффективность", "2160 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Габариты / вес", "1105 × 1060 × 38 мм · 13,5 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "920W 最大"], ["通道", "800W 全光谱 + 60W 远红 + 60W UV"], ["PPF / 光效", "2160 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["尺寸 / 净重", "1105 × 1060 × 38mm · 13.5kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz19-1000", category: "lighting", brand: "D&Z Horti", model: "DZ19 1000W + 100W FR + 100W UV", badge: "", power: "1200 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz19-1000.webp",
+    shortRu: "Три независимых канала: 1000 Вт Full Spectrum, 100 Вт FR и 100 Вт UV. PPF 2520 мкмоль/с.",
+    shortZh: "三通道独立调光：1000W 全光谱、100W 远红与 100W UV，PPF 2520 μmol/s。",
+    descRu: "Трёхканальный светильник DZ19: 1000 Вт Full Spectrum, 100 Вт FR и 100 Вт UV. Шесть спектральных комбинаций, независимый димминг и управление 0–10 В / 6P4C. Вход 220–240 В; PPF 2520 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ19 三通道植物补光灯：1000W 全光谱、100W 远红和 100W UV，支持六种光谱组合、通道独立调光及 0–10V / 6P4C 控制。输入 220–240V，PPF 2520 μmol/s，光效 2.70 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "1200 Вт макс."], ["Каналы", "1000W Full + 100W FR + 100W UV"], ["PPF / эффективность", "2520 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Габариты / вес", "1640 × 1100 × 38 мм · 17,5 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "1200W 最大"], ["通道", "1000W 全光谱 + 100W 远红 + 100W UV"], ["PPF / 光效", "2520 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["尺寸 / 净重", "1640 × 1100 × 38mm · 17.5kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "dz19-1200", category: "lighting", brand: "D&Z Horti", model: "DZ19 1200W + 100W FR + 100W UV", badge: "", power: "1400 Вт", spectrum: "Full + FR + UV", eac: true, featured: true, image: "assets/products/dz19-1200.webp",
+    shortRu: "Три независимых канала: 1200 Вт Full Spectrum, 100 Вт FR и 100 Вт UV. PPF 3240 мкмоль/с.",
+    shortZh: "三通道独立调光：1200W 全光谱、100W 远红与 100W UV，PPF 3240 μmol/s。",
+    descRu: "Трёхканальный светильник DZ19: 1200 Вт Full Spectrum, 100 Вт FR и 100 Вт UV. Шесть спектральных комбинаций, независимый димминг и управление 0–10 В / 6P4C. Вход 220–240 В; PPF 3240 мкмоль/с; эффективность 2,70 мкмоль/Дж; рассеивание 120°. Алюминиевый радиатор, складная конструкция 180°, IP54, гарантия 3 года.",
+    descZh: "DZ19 三通道植物补光灯：1200W 全光谱、100W 远红和 100W UV，支持六种光谱组合、通道独立调光及 0–10V / 6P4C 控制。输入 220–240V，PPF 3240 μmol/s，光效 2.70 μmol/J，配光角度 120°，铝制散热、180° 折叠结构，IP54，质保 3 年。",
+    specsRu: [["Мощность", "1400 Вт макс."], ["Каналы", "1200W Full + 100W FR + 100W UV"], ["PPF / эффективность", "3240 мкмоль/с · 2,70 мкмоль/Дж"], ["Напряжение", "220–240 В"], ["Габариты / вес", "1640 × 1100 × 38 мм · 21 кг"], ["Документы", "CE · EAC"]],
+    specsZh: [["功率", "1400W 最大"], ["通道", "1200W 全光谱 + 100W 远红 + 100W UV"], ["PPF / 光效", "3240 μmol/s · 2.70 μmol/J"], ["电压", "220–240V"], ["尺寸 / 净重", "1640 × 1100 × 38mm · 21kg"], ["认证", "CE · EAC"]]
+  },
+  {
+    id: "climate-01", category: "climate", brand: "D&Z Horti Selection", model: "Многоканальный контроллер освещения", modelZh: "多通道植物灯控制器", badge: "", power: "DC 12 В / 1 А", spectrum: "До 4 каналов", eac: false, featured: false, image: "assets/products/controller-01.webp",
+    shortRu: "До четырёх независимых каналов, таймер, пресеты спектра, APP и управление 0–10 В / PWM.",
+    shortZh: "最多四通道独立控制，支持定时、光谱预设、手机 APP 和 0–10V / PWM 调光。",
+    descRu: "Многоканальный контроллер для независимого управления до четырёх каналов освещения. Точное диммирование, таймер восхода и заката, пресеты спектра и управление через мобильное приложение. Вход DC 12 В / 1 А; выходы RJ45 8P и RJ14 6P; совместимость с 0–10 В / PWM. Датчик температуры и влажности приобретается отдельно. Сертификации CE / FCC.",
+    descZh: "多通道植物灯控制器，可独立控制最多四个照明通道，支持精确调光、日出日落定时、光谱预设及手机 APP 远程控制。输入 DC 12V / 1A，输出 RJ45 8P 与 RJ14 6P，兼容 0–10V / PWM。温湿度传感器为可选配件，需单独购买。认证：CE / FCC。",
+    specsRu: [["Каналы", "До 4 независимых"], ["Питание", "DC 12 В / 1 А"], ["Выходы", "RJ45 8P + RJ14 6P"], ["Управление", "APP · 0–10 В / PWM"], ["Функции", "Таймер · димминг · пресеты спектра"], ["Датчик", "Температура / влажность, опция"], ["Сертификации", "CE · FCC"]],
+    specsZh: [["通道", "最多 4 个独立通道"], ["供电", "DC 12V / 1A"], ["输出", "RJ45 8P + RJ14 6P"], ["控制", "APP · 0–10V / PWM"], ["功能", "定时 · 调光 · 光谱预设"], ["传感器", "温湿度传感器，选配"], ["认证", "CE · FCC"]]
+  },
+  {
+    id: "fan-01", category: "ventilation", brand: "D&Z Horti Selection", model: "Клипсовый вентилятор", modelZh: "夹持式循环风扇", badge: "", power: "10 Вт", spectrum: "330 CFM", eac: false, featured: false, image: "assets/products/clip-fan.webp",
+    shortRu: "Тихий EC-вентилятор с креплением на стойку, десятью скоростями и расходом 330 CFM.",
+    shortZh: "静音 EC 无刷电机，支持杆件夹持安装和十档调速，风量 330 CFM。",
+    descRu: "Тихий клипсовый вентилятор с долговечным EC-бесщёточным двигателем. Десять скоростей для разных стадий роста, три положения потока и крепление на стойку. Диаметр 6 дюймов; мощность 10 Вт; скорость 2500 об/мин; воздушный поток 330 CFM; уровень шума <35 дБА. Питание 100–240 В, 50/60 Гц. Комплектуется креплением и пультом в зависимости от исполнения.",
+    descZh: "采用长寿命 EC 无刷电机的静音夹持风扇，提供十档转速和三种风向角度，可夹装在种植帐篷杆件上。规格：直径 6 英寸，功率 10W，转速 2500rpm，风量 330CFM，噪音 <35dBA，供电 100–240V / 50–60Hz。随货附夹持支架，遥控器视具体版本配置。",
+    specsRu: [["Диаметр", "6 дюймов"], ["Мощность", "10 Вт"], ["Воздушный поток", "330 CFM"], ["Скорость", "2500 об/мин · 10 режимов"], ["Шум", "<35 дБА"], ["Напряжение", "100–240 В · 50/60 Гц"], ["Крепление", "Стойка 0,6–1,2 дюйма"]],
+    specsZh: [["直径", "6 英寸"], ["功率", "10W"], ["风量", "330CFM"], ["转速", "2500rpm · 10 档"], ["噪音", "<35dBA"], ["电压", "100–240V · 50–60Hz"], ["夹持范围", "0.6–1.2 英寸杆件"]]
+  },
+  {
+    id: "fan-02", category: "ventilation", brand: "D&Z Horti Selection", model: "Канальный вентилятор", modelZh: "管道风机", badge: "", power: "По модели", spectrum: "Канальный", eac: false, featured: false, image: "assets/products/inline-fan.webp",
+    shortRu: "Канальный вентилятор для вентиляции и фильтрации гроутента. Диаметр и воздушный поток — по модели.",
+    shortZh: "用于种植帐篷通风与过滤系统的管道风机，直径和风量按具体型号确认。",
+    descRu: "Канальный вентилятор для организации притока и вытяжки в гроутенте и фильтрационной системе. Компоновка включает входной и выходной монтажные фланцы, лопасти, EC-двигатель и клеммную коробку. Мощность, диаметр, воздушный поток и уровень шума подтверждаются по выбранной модели перед оформлением заказа.",
+    descZh: "用于种植帐篷进排气及过滤系统的管道风机，结构包含进风法兰、出风法兰、叶片、EC 电机和接线盒。具体功率、直径、风量和噪音按所选型号确认，报价前由业务员核对。",
+    specsRu: [["Тип", "Канальный вентилятор"], ["Компоновка", "Фланцы · лопасти · EC-мотор · клеммная коробка"], ["Мощность", "По выбранной модели"], ["Диаметр", "По выбранной модели"], ["Воздушный поток", "По выбранной модели"], ["Напряжение", "Уточняется перед заказом"]],
+    specsZh: [["类型", "管道风机"], ["结构", "法兰 · 叶片 · EC 电机 · 接线盒"], ["功率", "按型号确认"], ["直径", "按型号确认"], ["风量", "按型号确认"], ["电压", "下单前确认"]]
+  },
+  {
+    id: "co2-01", category: "co2", brand: "Barbara Selection", model: "Регулятор давления CO₂", modelZh: "CO₂ 压力调节器", badge: "", power: "120 В", spectrum: "5–15 scf/ч", eac: false, featured: false, image: "assets/products/co2-regulator.webp",
+    shortRu: "Регулятор с точным расходомером 5–15 scf/ч, соленоидным клапаном и шлангом 3,7 м.",
+    shortZh: "配备 5–15 scf/h 精密流量计、电磁阀和 3.7 米 CO₂ 供气管。",
+    descRu: "Регулятор давления для систем подачи CO₂. Совместим с CO₂-контроллерами Barbara и таймерами на 120 В. Точный расходомер 5–15 scf/ч, соленоидный клапан, 12-футовый шланг, два пластиковых уплотнителя и безмасляный манометр. Питание от заземлённой сети 120 В. Для работы в сети 220–240 В необходимо подтвердить исполнение или использовать преобразователь.",
+    descZh: "用于 CO₂ 供给系统的压力调节器，可搭配 Barbara CO₂ 控制器或 120V 定时器。配备 5–15 scf/h 精密流量计、电磁阀、12 英尺供气管、两个塑料密封垫和无油压力表。输入为 120V 接地电源；在 220–240V 电网使用前，需确认版本或配置变压器。",
+    specsRu: [["Расход", "5–15 scf/ч"], ["Питание", "120 В"], ["Клапан", "Соленоидный"], ["Шланг", "12 футов / 3,7 м"], ["Комплект", "Два уплотнителя"], ["Манометр", "Безмасляный"], ["Совместимость", "CO₂-контроллеры / таймеры 120 В"]],
+    specsZh: [["流量", "5–15 scf/h"], ["供电", "120V"], ["阀门", "电磁阀"], ["供气管", "12 英尺 / 3.7m"], ["配件", "两个密封垫"], ["压力表", "无油式"], ["兼容", "120V CO₂ 控制器 / 定时器"]]
+  },
+  {
+    id: "co2-02", category: "co2", brand: "Barbara Selection", model: "PPM-B1 CO₂-контроллер", modelZh: "PPM-B1 CO₂ 控制器", badge: "", power: "120 В / 14,5 А", spectrum: "CO₂ / PPM", eac: false, featured: false, image: "assets/products/co2-controller.webp",
+    shortRu: "Контроллер CO₂ с датчиком PPM, фотоячейкой и автоматическим отключением нагрузки ночью.",
+    shortZh: "CO₂ 控制器，内置 PPM 传感器和光敏元件，夜间自动关闭负载输出。",
+    descRu: "PPM-B1 управляет подачей CO₂ по настраиваемому уставному значению. Датчик Amphenol, фотоячейка день/ночь, функции повышения и снижения CO₂, фиксированная мёртвая зона 50 PPM и калибровка 400 PPM. Максимальная нагрузка 14,5 А при 120 В / 60 Гц; датчик 4,5 м; 130 × 120 × 50 мм; IP20, только для помещения. Для сети 220–240 В требуется подтвердить исполнение или преобразователь.",
+    descZh: "PPM-B1 根据可设定的 CO₂ 目标浓度自动控制供给，采用 Amphenol CO₂ 传感器和昼夜光敏元件，夜间自动关闭负载。支持 CO₂ 提升与降低模式，死区 50PPM，校准点 400PPM。最大负载 14.5A @ 120V / 60Hz，传感器线长 4.5m，尺寸 130 × 120 × 50mm，IP20，仅限室内使用。接入 220–240V 前需确认版本或配置变压器。",
+    specsRu: [["Нагрузка", "14,5 А макс. · 120 В / 60 Гц"], ["Датчик", "Amphenol CO₂ · кабель 4,5 м"], ["Уставка по умолчанию", "1000 PPM"], ["Мёртвая зона", "50 PPM"], ["Калибровка", "400 PPM"], ["Габариты / вес", "130 × 120 × 50 мм · 1 кг"], ["Защита / применение", "IP20 · только помещение"]],
+    specsZh: [["负载", "最大 14.5A · 120V / 60Hz"], ["传感器", "Amphenol CO₂ · 线长 4.5m"], ["默认设定", "1000PPM"], ["死区", "50PPM"], ["校准", "400PPM"], ["尺寸 / 重量", "130 × 120 × 50mm · 1kg"], ["防护 / 环境", "IP20 · 仅限室内"]]
+  }
 ];
 
 const greatpharProducts = [
-  { id: "greatphar-dz22-500", category: "greatphar", brand: "Greatphar", model: "DZ22 500W", badge: "", power: "500 Вт", spectrum: "Quantum board", eac: false, placeholder: true, descKey: "greatProductDesc", image: "assets/products/greatphar-dz22-500.webp" },
-  { id: "greatphar-dz32-240", category: "greatphar", brand: "Greatphar", model: "DZ32 240W", badge: "", power: "240 Вт", spectrum: "Quantum board", eac: false, placeholder: true, descKey: "greatProductDesc", image: "assets/products/greatphar-dz32-240.webp" },
+  {
+    id: "greatphar-gp600pro", category: "greatphar", brand: "Greatphar", model: "GP-600pro", badge: "", power: "600 Вт", spectrum: "465 / 660 / 730 нм", eac: true, featured: false, image: "assets/products/greatphar-gp600pro.webp",
+    shortRu: "Профессиональный светильник 600 Вт с PPF 2100 мкмоль/с, внешним драйвером и IP65.",
+    shortZh: "600W 专业温室补光灯，PPF 2100 μmol/s，外置电源，IP65 防护。",
+    descRu: "GP-600pro — профессиональный светильник для гидропоники и теплиц. Внешний драйвер, регулировка 0–10 В и Bluetooth, одно- или двухканальное исполнение. Спектр канала 1: 465 + 660 + 730 нм; канал 2 (опция): 730 нм. PPF 2100 мкмоль/с; эффективность ≥3,5 мкмоль/Дж; угол 135° × 110°; вход 200–480 В; IP65; ресурс Q90 > 36 000 часов; гарантия 5 лет. Сертификации CE / RoHS / EAC.",
+    descZh: "GP-600pro 是面向水培和温室的专业植物补光灯，采用外置电源，支持 0–10V 调光和蓝牙控制，可选单通道或双通道版本。通道 1 光谱为 465 + 660 + 730nm，通道 2（选配）为 730nm。PPF 2100 μmol/s，光效 ≥3.5 μmol/J，配光角度 135° × 110°，输入 200–480V，IP65，Q90 寿命 >36,000 小时，质保 5 年。认证：CE / RoHS / EAC。",
+    specsRu: [["Мощность", "600 Вт"], ["PPF / эффективность", "2100 мкмоль/с · ≥3,5 мкмоль/Дж"], ["Напряжение", "200–480 В · 50/60 Гц"], ["Каналы", "1 или 2"], ["Спектр", "465 + 660 + 730 нм · опция 730 нм"], ["Управление", "0–10 В · Bluetooth"], ["Габариты / вес", "322 × 332,2 × 93,3 мм · 11 кг"], ["Защита / гарантия", "IP65 · 5 лет"], ["Сертификации", "CE · RoHS · EAC"]],
+    specsZh: [["功率", "600W"], ["PPF / 光效", "2100 μmol/s · ≥3.5 μmol/J"], ["电压", "200–480V · 50–60Hz"], ["通道", "1 或 2 通道"], ["光谱", "465 + 660 + 730nm · 可选 730nm"], ["控制", "0–10V · 蓝牙"], ["尺寸 / 净重", "322 × 332.2 × 93.3mm · 11kg"], ["防护 / 质保", "IP65 · 5 年"], ["认证", "CE · RoHS · EAC"]]
+  },
+  {
+    id: "greatphar-gp1000pro", category: "greatphar", brand: "Greatphar", model: "GP-1000pro", badge: "", power: "1000 Вт", spectrum: "465 / 660 / 730 нм", eac: true, featured: false, image: "assets/products/greatphar-gp1000pro.webp",
+    shortRu: "Профессиональный светильник 1000 Вт с PPF 3500 мкмоль/с, внешним драйвером и IP65.",
+    shortZh: "1000W 专业温室补光灯，PPF 3500 μmol/s，外置电源，IP65 防护。",
+    descRu: "GP-1000pro — профессиональный светильник для гидропоники и теплиц. Внешний драйвер, регулировка 0–10 В и Bluetooth, одно- или двухканальное исполнение. Спектр канала 1: 465 + 660 + 730 нм; канал 2 (опция): 730 нм. PPF 3500 мкмоль/с; эффективность ≥3,5 мкмоль/Дж; угол 135° × 110°; вход 200–480 В; IP65; ресурс Q90 > 36 000 часов; гарантия 5 лет. Сертификации CE / RoHS / EAC.",
+    descZh: "GP-1000pro 是面向水培和温室的专业植物补光灯，采用外置电源，支持 0–10V 调光和蓝牙控制，可选单通道或双通道版本。通道 1 光谱为 465 + 660 + 730nm，通道 2（选配）为 730nm。PPF 3500 μmol/s，光效 ≥3.5 μmol/J，配光角度 135° × 110°，输入 200–480V，IP65，Q90 寿命 >36,000 小时，质保 5 年。认证：CE / RoHS / EAC。",
+    specsRu: [["Мощность", "1000 Вт"], ["PPF / эффективность", "3500 мкмоль/с · ≥3,5 мкмоль/Дж"], ["Напряжение", "200–480 В · 50/60 Гц"], ["Каналы", "1 или 2"], ["Спектр", "465 + 660 + 730 нм · опция 730 нм"], ["Управление", "0–10 В · Bluetooth"], ["Габариты / вес", "614,5 × 332,2 × 93,3 мм · 18 кг"], ["Защита / гарантия", "IP65 · 5 лет"], ["Сертификации", "CE · RoHS · EAC"]],
+    specsZh: [["功率", "1000W"], ["PPF / 光效", "3500 μmol/s · ≥3.5 μmol/J"], ["电压", "200–480V · 50–60Hz"], ["通道", "1 或 2 通道"], ["光谱", "465 + 660 + 730nm · 可选 730nm"], ["控制", "0–10V · 蓝牙"], ["尺寸 / 净重", "614.5 × 332.2 × 93.3mm · 18kg"], ["防护 / 质保", "IP65 · 5 年"], ["认证", "CE · RoHS · EAC"]]
+  }
 ];
 const allProducts = [...products, ...greatpharProducts];
 
@@ -398,22 +517,43 @@ function esc(str) {
   return String(str).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[ch]));
 }
 
+function modelText(product) {
+  return state.lang === "zh" && product.modelZh ? product.modelZh : product.model;
+}
+
+function productDescription(product) {
+  if (product.descRu) return state.lang === "ru" ? product.descRu : product.descZh;
+  return t(product.descKey);
+}
+
+function productShortDescription(product) {
+  if (product.shortRu) return state.lang === "ru" ? product.shortRu : product.shortZh;
+  return productDescription(product);
+}
+
+function productSpecs(product) {
+  if (product.specsRu) return state.lang === "ru" ? product.specsRu : product.specsZh;
+  return state.lang === "ru"
+    ? [["Мощность", product.power], ["Спектр / серия", product.spectrum], ["Напряжение", product.placeholder ? "Уточняется" : "220–240 В"], ["Документы", product.eac ? "EAC" : "По запросу"]]
+    : [["功率", product.power], ["光谱 / 系列", product.spectrum], ["电压", product.placeholder ? "待确认" : "220–240 V"], ["文件", product.eac ? "EAC" : "按需提供"]];
+}
+
 function waLink(number, message) {
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 }
 
 function productMessage(product) {
   return state.lang === "ru"
-    ? `Здравствуйте! Интересует ${product.brand} ${product.model}. Прошу прислать оптовую цену, наличие и условия поставки со склада в Москве.`
-    : `你好！我想咨询 ${product.brand} ${product.model}，请提供批发价、莫斯科仓库存和供货条件。`;
+    ? `Здравствуйте! Интересует ${product.brand} ${modelText(product)}. Прошу прислать оптовую цену, наличие и условия поставки со склада в Москве.`
+    : `你好！我想咨询 ${product.brand} ${modelText(product)}，请提供批发价、莫斯科仓库存和供货条件。`;
 }
 
 function quoteMessage() {
   const list = [...state.quote].map(id => allProducts.find(p => p.id === id)).filter(Boolean);
   if (state.lang === "ru") {
-    return `Здравствуйте! Прошу прислать КП для гроушопа на следующие позиции:\n\n${list.map((p, i) => `${i + 1}. ${p.brand} ${p.model}`).join("\n")}\n\nГород: \nНазвание магазина: `;
+    return `Здравствуйте! Прошу прислать КП для гроушопа на следующие позиции:\n\n${list.map((p, i) => `${i + 1}. ${p.brand} ${modelText(p)}`).join("\n")}\n\nГород: \nНазвание магазина: `;
   }
-  return `你好！请为以下产品提供批发报价：\n\n${list.map((p, i) => `${i + 1}. ${p.brand} ${p.model}`).join("\n")}\n\n城市：\n门店名称：`;
+  return `你好！请为以下产品提供批发报价：\n\n${list.map((p, i) => `${i + 1}. ${p.brand} ${modelText(p)}`).join("\n")}\n\n城市：\n门店名称：`;
 }
 
 function icon(name, size = 20) {
@@ -547,11 +687,11 @@ function productCardHTML(p) {
   const added = state.quote.has(p.id);
   const badgeKey = p.badge === "hit" ? "badgeHit" : p.badge === "new" ? "badgeNew" : "badgeSoon";
   return `<article class="product-card ${p.placeholder && !p.image ? "is-placeholder" : ""}">
-    <div class="product-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}" loading="lazy">` : productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : p.badge === "new" ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
+    <div class="product-visual">${p.image ? `<img src="${p.image}" alt="${esc(modelText(p))}" loading="lazy">` : productArt(p.category)}${p.badge ? `<span class="product-badge ${p.badge === "soon" ? "gray" : p.badge === "new" ? "orange" : ""}">${t(badgeKey)}</span>` : ""}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div>
     <div class="product-body">
       <span class="product-brand">${esc(p.brand)}</span>
-      <h3 class="product-title">${esc(p.model)}</h3>
-      <p class="product-short">${p.placeholder ? t(p.descKey) : t("productDescLight")}</p>
+      <h3 class="product-title">${esc(modelText(p))}</h3>
+      <p class="product-short">${productShortDescription(p)}</p>
       <div class="product-specs"><span class="spec-pill">${esc(p.power)}</span><span class="spec-pill">${esc(p.spectrum)}</span></div>
       <div class="product-bottom">
         <div class="price-request"><strong>${t("priceRequest")}</strong>${p.eac ? `<span class="eac-mini">${icon("shield", 12)} EAC</span>` : ""}</div>
@@ -614,7 +754,7 @@ function homeHTML() {
 
 function filteredProducts() {
   const q = state.search.trim().toLowerCase();
-  return products.filter(p => (state.filter === "all" || p.category === state.filter) && (!q || `${p.brand} ${p.model} ${p.category}`.toLowerCase().includes(q)));
+  return products.filter(p => (state.filter === "all" || p.category === state.filter) && (!q || `${p.brand} ${p.model} ${p.modelZh || ""} ${p.category}`.toLowerCase().includes(q)));
 }
 
 function productGridHTML() {
@@ -695,15 +835,13 @@ function renderModal() {
     const p = allProducts.find(x => x.id === state.modal.id);
     if (!p) { state.modal = null; root.innerHTML = ""; return; }
     const added = state.quote.has(p.id);
-    const specs = state.lang === "ru"
-      ? [["Мощность", p.power], ["Спектр / серия", p.spectrum], ["Напряжение", p.placeholder ? "Уточняется" : "220–240 В"], ["Документы", p.eac ? "EAC" : "По запросу"], ["Коробка / вес", "Уточняется"]]
-      : [["功率", p.power], ["光谱 / 系列", p.spectrum], ["电压", p.placeholder ? "待确认" : "220–240 V"], ["文件", p.eac ? "EAC" : "按需提供"], ["箱规 / 毛重", "待补充"]];
-    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" role="dialog" aria-modal="true" aria-label="${esc(p.model)}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="product-modal-grid"><div class="modal-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}">` : productArt(p.category)}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div><div class="modal-content"><span class="product-brand">${esc(p.brand)}</span><h2>${esc(p.model)}</h2><p class="modal-desc">${t(p.descKey)}</p><div class="modal-spec-table">${specs.map(([k,v]) => `<div class="modal-spec-row"><span>${k}</span><strong>${esc(v)}</strong></div>`).join("")}</div><div class="modal-actions"><a class="btn btn-green" href="${waLink(WA1, productMessage(p))}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("priceRequest")}</a><button class="btn btn-outline" data-quote="${p.id}">${icon(added ? "check" : "bag", 16)} ${added ? t("addedQuote") : t("addQuote")}</button></div><p class="modal-note">${t("topbarNote")}</p></div></div></div></div>`;
+    const specs = productSpecs(p);
+    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" role="dialog" aria-modal="true" aria-label="${esc(modelText(p))}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="product-modal-grid"><div class="modal-visual">${p.image ? `<img src="${p.image}" alt="${esc(modelText(p))}">` : productArt(p.category)}${p.placeholder && !p.image ? `<span class="photo-soon">${t("photoSoon")}</span>` : ""}</div><div class="modal-content"><span class="product-brand">${esc(p.brand)}</span><h2>${esc(modelText(p))}</h2><p class="modal-desc">${productDescription(p)}</p><div class="modal-spec-table">${specs.map(([k,v]) => `<div class="modal-spec-row"><span>${k}</span><strong>${esc(v)}</strong></div>`).join("")}</div><div class="modal-actions"><a class="btn btn-green" href="${waLink(WA1, productMessage(p))}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("priceRequest")}</a><button class="btn btn-outline" data-quote="${p.id}">${icon(added ? "check" : "bag", 16)} ${added ? t("addedQuote") : t("addQuote")}</button></div><p class="modal-note">${t("topbarNote")}</p></div></div></div></div>`;
   } else if (state.modal.type === "login") {
     root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:520px" role="dialog" aria-modal="true" aria-label="${t("partnerTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("partnerTitle")}</h2><p>${t("partnerDesc")}</p><form id="partner-access-form" style="margin-top:22px"><div class="field"><label>${t("partnerEmail")}</label><input name="email" type="email" required /></div><div class="field" style="margin-top:12px"><label>${t("partnerPassword")}</label><input name="password" type="password" minlength="4" required /></div><button class="btn btn-green btn-block" type="submit" style="margin-top:16px">${t("partnerSubmit")} ${icon("arrow", 16)}</button><p class="form-note">${t("partnerNote")}</p></form></div></div></div>`;
   } else if (state.modal.type === "quote") {
     const list = [...state.quote].map(id => allProducts.find(p => p.id === id)).filter(Boolean);
-    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:640px" role="dialog" aria-modal="true" aria-label="${t("quoteTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("quoteTitle")}</h2><p>${t("quoteDesc")}</p>${list.length ? `<div class="quote-list">${list.map(p => `<div class="quote-item"><div class="quote-item-visual">${p.image ? `<img src="${p.image}" alt="${esc(p.model)}">` : productArt(p.category)}</div><div><strong>${esc(p.model)}</strong><span>${esc(p.brand)} · ${t("priceRequest")}</span></div><button data-quote="${p.id}" aria-label="Remove">${icon("trash")}</button></div>`).join("")}</div><a class="btn btn-green btn-block" href="${waLink(WA1, quoteMessage())}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("quoteSend")}</a><button class="btn btn-outline btn-block" data-clear-quote style="margin-top:9px">${t("quoteClear")}</button>` : `<div class="quote-empty">${t("quoteEmpty")}</div><a class="btn btn-dark btn-block" href="#/catalog" data-close-modal style="margin-top:14px">${navT("catalog")} ${icon("arrow", 16)}</a>`}</div></div></div>`;
+    root.innerHTML = `<div class="modal-backdrop" data-backdrop><div class="modal" style="max-width:640px" role="dialog" aria-modal="true" aria-label="${t("quoteTitle")}"><button class="modal-close" data-close-modal aria-label="Close">${icon("close")}</button><div class="quote-modal"><div class="section-kicker">D&Z Horti · B2B</div><h2>${t("quoteTitle")}</h2><p>${t("quoteDesc")}</p>${list.length ? `<div class="quote-list">${list.map(p => `<div class="quote-item"><div class="quote-item-visual">${p.image ? `<img src="${p.image}" alt="${esc(modelText(p))}">` : productArt(p.category)}</div><div><strong>${esc(modelText(p))}</strong><span>${esc(p.brand)} · ${t("priceRequest")}</span></div><button data-quote="${p.id}" aria-label="Remove">${icon("trash")}</button></div>`).join("")}</div><a class="btn btn-green btn-block" href="${waLink(WA1, quoteMessage())}" target="_blank" rel="noopener">${icon("whatsapp", 17)} ${t("quoteSend")}</a><button class="btn btn-outline btn-block" data-clear-quote style="margin-top:9px">${t("quoteClear")}</button>` : `<div class="quote-empty">${t("quoteEmpty")}</div><a class="btn btn-dark btn-block" href="#/catalog" data-close-modal style="margin-top:14px">${navT("catalog")} ${icon("arrow", 16)}</a>`}</div></div></div>`;
   }
 }
 
